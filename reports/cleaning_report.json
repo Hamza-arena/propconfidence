@@ -1,0 +1,26 @@
+{
+ "sale": {
+  "rows_in": 22469,
+  "quarantined": 243,
+  "quarantine_reasons": {
+   "ppm_outlier": 235,
+   "bad_area": 10
+  },
+  "duplicates_removed": 140,
+  "rows_clean": 22086,
+  "localities": 610,
+  "missing_rooms": 5079
+ },
+ "rent": {
+  "rows_in": 8166,
+  "quarantined": 73,
+  "quarantine_reasons": {
+   "ppm_outlier": 72,
+   "bad_area": 2
+  },
+  "duplicates_removed": 2996,
+  "rows_clean": 5097,
+  "localities": 364,
+  "missing_rooms": 1375
+ }
+}

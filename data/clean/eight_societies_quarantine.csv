@@ -1,0 +1,1172 @@
+locality,asking_price_pkr,area_marla,bedrooms,bathrooms,property_type,source,year_label,price_per_marla_pkr,quarantine_reason,dataset
+Model Town,220000000.0,120.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1833333.3333333333,bad_area;,base_2018_19
+Gulberg,360000000.0,200.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,1800000.0,bad_area;,base_2018_19
+Johar Town,90000000.0,100.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,900000.0,ppm_outlier;,base_2018_19
+Gulberg,350000000.0,120.0,6.0,5.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Gulberg,330000000.0,120.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,2750000.0,bad_area;,base_2018_19
+Gulberg,350000000.0,120.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Gulberg,7913000.0,1.7,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,4654705.882352942,ppm_outlier;,base_2018_19
+Gulberg,42500000.0,40.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,1062500.0,ppm_outlier;,base_2018_19
+Wapda Town,28000000.0,8.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,3500000.0,ppm_outlier;,base_2018_19
+DHA Defence,182500000.0,40.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,4562500.0,ppm_outlier;,base_2018_19
+Gulberg,1500000.0,1.3,1.0,0.0,Flat,zameen_cc0_2018_2019,2018-19,1153846.1538461538,ppm_outlier;,base_2018_19
+DHA Defence,179500000.0,40.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4487500.0,ppm_outlier;,base_2018_19
+Gulberg,90000000.0,20.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Bahria Town,16500000.0,5.3,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,3113207.5471698116,ppm_outlier;,base_2018_19
+Bahria Town,52500000.0,50.0,4.0,7.0,House,zameen_cc0_2018_2019,2018-19,1050000.0,ppm_outlier;,base_2018_19
+Wapda Town,75000000.0,20.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,3750000.0,ppm_outlier;,base_2018_19
+Cantt,4000000.0,5.0,2.0,3.0,House,zameen_cc0_2018_2019,2018-19,800000.0,ppm_outlier;,base_2018_19
+Johar Town,15000000.0,3.5,5.0,4.0,House,zameen_cc0_2018_2019,2018-19,4285714.285714285,ppm_outlier;,base_2018_19
+Gulberg,11000000.0,9.0,6.0,3.0,House,zameen_cc0_2018_2019,2018-19,1222222.2222222222,ppm_outlier;,base_2018_19
+Cantt,82500000.0,20.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,4125000.0,ppm_outlier;,base_2018_19
+Wapda Town,67500000.0,20.0,7.0,6.0,House,zameen_cc0_2018_2019,2018-19,3375000.0,ppm_outlier;,base_2018_19
+Cantt,12500000.0,15.0,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,833333.3333333334,ppm_outlier;,base_2018_19
+Johar Town,85000000.0,20.0,4.0,6.0,House,zameen_cc0_2018_2019,2018-19,4250000.0,ppm_outlier;,base_2018_19
+Bahria Town,22500000.0,20.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Gulberg,36000000.0,40.0,8.0,4.0,House,zameen_cc0_2018_2019,2018-19,900000.0,ppm_outlier;,base_2018_19
+Model Town,15000000.0,15.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,1000000.0,ppm_outlier;,base_2018_19
+DHA Defence,22500000.0,20.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Model Town,200000000.0,46.0,7.0,7.0,House,zameen_cc0_2018_2019,2018-19,4347826.0869565215,ppm_outlier;,base_2018_19
+Allama Iqbal Town,32500000.0,8.0,5.0,4.0,House,zameen_cc0_2018_2019,2018-19,4062500.0,ppm_outlier;,base_2018_19
+Bahria Town,16800000.0,5.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,3360000.0,ppm_outlier;,base_2018_19
+DHA Defence,22500000.0,20.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Cantt,100000000.0,24.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,4166666.6666666665,ppm_outlier;,base_2018_19
+DHA Defence,20000000.0,19.0,2.0,1.0,House,zameen_cc0_2018_2019,2018-19,1052631.5789473683,ppm_outlier;,base_2018_19
+DHA Defence,90000000.0,20.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Gulberg,40000000.0,40.0,9.0,6.0,House,zameen_cc0_2018_2019,2018-19,1000000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,45000000.0,10.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Johar Town,12500000.0,10.2,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,1225490.1960784316,ppm_outlier;,base_2018_19
+Johar Town,40000000.0,34.0,8.0,10.0,House,zameen_cc0_2018_2019,2018-19,1176470.5882352942,ppm_outlier;,base_2018_19
+Model Town,350000000.0,120.0,0.0,6.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Bahria Town,50000000.0,48.0,4.0,4.0,House,zameen_cc0_2018_2019,2018-19,1041666.6666666666,ppm_outlier;,base_2018_19
+DHA Defence,180000000.0,40.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,11500000.0,10.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1150000.0,ppm_outlier;,base_2018_19
+DHA Defence,24000000.0,20.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,1200000.0,ppm_outlier;,base_2018_19
+Johar Town,1850000.0,0.8,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,2312500.0,bad_area;,base_2018_19
+Bahria Town,30000000.0,10.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,3000000.0,ppm_outlier;,base_2018_19
+Cantt,5000000.0,6.0,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,833333.3333333334,ppm_outlier;,base_2018_19
+Johar Town,5800000.0,5.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1160000.0,ppm_outlier;,base_2018_19
+Model Town,400000000.0,120.0,9.0,10.0,House,zameen_cc0_2018_2019,2018-19,3333333.3333333335,bad_area;,base_2018_19
+Allama Iqbal Town,35000000.0,8.6,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,4069767.4418604653,ppm_outlier;,base_2018_19
+Model Town,55000000.0,40.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,1375000.0,ppm_outlier;,base_2018_19
+DHA Defence,22500000.0,5.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+DHA Defence,365000000.0,80.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,4562500.0,ppm_outlier;,base_2018_19
+Bahria Town,30000000.0,10.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,3000000.0,ppm_outlier;,base_2018_19
+DHA Defence,22500000.0,5.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+DHA Defence,365000000.0,80.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,4562500.0,ppm_outlier;,base_2018_19
+Cantt,450000000.0,170.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,2647058.8235294116,bad_area;,base_2018_19
+DHA Defence,24000000.0,20.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,1200000.0,ppm_outlier;,base_2018_19
+Cantt,330000000.0,110.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,3000000.0,bad_area;,base_2018_19
+Allama Iqbal Town,21500000.0,5.0,4.0,2.0,House,zameen_cc0_2018_2019,2018-19,4300000.0,ppm_outlier;,base_2018_19
+Johar Town,29500000.0,7.5,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,3933333.3333333335,ppm_outlier;,base_2018_19
+Model Town,350000000.0,120.0,7.0,6.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Model Town,280000000.0,120.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,2333333.3333333335,bad_area;,base_2018_19
+DHA Defence,10500000.0,2.3,1.0,2.0,Flat,zameen_cc0_2018_2019,2018-19,4565217.391304349,ppm_outlier;,base_2018_19
+Bahria Town,40000000.0,13.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,3076923.076923077,ppm_outlier;,base_2018_19
+Allama Iqbal Town,14500000.0,12.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,1208333.3333333333,ppm_outlier;,base_2018_19
+DHA Defence,180000000.0,40.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+DHA Defence,22500000.0,5.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+DHA Defence,89900000.0,20.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,4495000.0,ppm_outlier;,base_2018_19
+Gulberg,90000000.0,20.0,4.0,3.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Johar Town,18000000.0,15.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1200000.0,ppm_outlier;,base_2018_19
+DHA Defence,182500000.0,40.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4562500.0,ppm_outlier;,base_2018_19
+Bahria Town,15000000.0,5.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,3000000.0,ppm_outlier;,base_2018_19
+Cantt,160000000.0,40.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,4000000.0,ppm_outlier;,base_2018_19
+Bahria Town,15000000.0,14.0,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,1071428.5714285714,ppm_outlier;,base_2018_19
+Gulberg,700000000.0,192.0,11.0,10.0,House,zameen_cc0_2018_2019,2018-19,3645833.3333333335,bad_area;,base_2018_19
+Allama Iqbal Town,44000000.0,10.0,4.0,4.0,House,zameen_cc0_2018_2019,2018-19,4400000.0,ppm_outlier;,base_2018_19
+DHA Defence,19900000.0,20.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,995000.0,ppm_outlier;,base_2018_19
+Gulberg,675000000.0,180.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,3750000.0,bad_area;,base_2018_19
+Johar Town,17500000.0,20.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,875000.0,ppm_outlier;,base_2018_19
+Wapda Town,24900000.0,20.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,1245000.0,ppm_outlier;,base_2018_19
+Johar Town,40000000.0,10.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4000000.0,ppm_outlier;,base_2018_19
+Wapda Town,16500000.0,5.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,3300000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,40000000.0,32.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,1250000.0,ppm_outlier;,base_2018_19
+Wapda Town,16500000.0,5.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,3300000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,40000000.0,36.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,1111111.111111111,ppm_outlier;,base_2018_19
+Model Town,330000000.0,120.0,8.0,8.0,House,zameen_cc0_2018_2019,2018-19,2750000.0,bad_area;,base_2018_19
+Model Town,370000000.0,120.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,3083333.3333333335,bad_area;,base_2018_19
+Bahria Town,7000000.0,6.0,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,1166666.6666666667,ppm_outlier;,base_2018_19
+Model Town,14000000.0,10.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,1400000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,12500000.0,3.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,4166666.6666666665,ppm_outlier;,base_2018_19
+Bahria Town,4000000.0,5.0,4.0,0.0,House,zameen_cc0_2018_2019,2018-19,800000.0,ppm_outlier;,base_2018_19
+Wapda Town,16500000.0,20.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,825000.0,ppm_outlier;,base_2018_19
+Bahria Town,10500000.0,10.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,1050000.0,ppm_outlier;,base_2018_19
+Cantt,135000000.0,32.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4218750.0,ppm_outlier;,base_2018_19
+DHA Defence,12000000.0,10.0,4.0,0.0,House,zameen_cc0_2018_2019,2018-19,1200000.0,ppm_outlier;,base_2018_19
+Johar Town,40000000.0,10.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,4000000.0,ppm_outlier;,base_2018_19
+DHA Defence,89000000.0,20.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4450000.0,ppm_outlier;,base_2018_19
+Johar Town,42500000.0,10.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,4250000.0,ppm_outlier;,base_2018_19
+Model Town,85000000.0,20.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,4250000.0,ppm_outlier;,base_2018_19
+DHA Defence,18100000.0,20.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,905000.0,ppm_outlier;,base_2018_19
+DHA Defence,45000000.0,40.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Bahria Town,10000000.0,10.5,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,952380.9523809524,ppm_outlier;,base_2018_19
+Bahria Town,1056000.0,2.0,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,528000.0,ppm_outlier;,base_2018_19
+Model Town,180000000.0,40.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Bahria Town,5000000.0,1.8,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,2777777.7777777775,ppm_outlier;,base_2018_19
+Bahria Town,900000.0,2.4,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,375000.0,bad_price;,base_2018_19
+Wapda Town,24500000.0,20.0,8.0,8.0,House,zameen_cc0_2018_2019,2018-19,1225000.0,ppm_outlier;,base_2018_19
+DHA Defence,90000000.0,20.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Bahria Town,3800000.0,1.3,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,2923076.923076923,ppm_outlier;,base_2018_19
+Bahria Town,70000000.0,20.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,3500000.0,ppm_outlier;,base_2018_19
+Cantt,2250000.0,3.0,1.0,1.0,House,zameen_cc0_2018_2019,2018-19,750000.0,ppm_outlier;,base_2018_19
+DHA Defence,4000000.0,10.6,3.0,3.0,Flat,zameen_cc0_2018_2019,2018-19,377358.49056603777,ppm_outlier;,base_2018_19
+Bahria Town,35000000.0,10.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,3500000.0,ppm_outlier;,base_2018_19
+Cantt,145000000.0,160.0,3.0,0.0,House,zameen_cc0_2018_2019,2018-19,906250.0,bad_area;,base_2018_19
+Model Town,360000000.0,120.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,3000000.0,bad_area;,base_2018_19
+Model Town,550000000.0,170.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,3235294.117647059,bad_area;,base_2018_19
+Johar Town,3400000.0,1.4,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,2428571.4285714286,ppm_outlier;,base_2018_19
+Bahria Town,1569000.0,2.6,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,603461.5384615385,ppm_outlier;,base_2018_19
+Model Town,95000000.0,22.0,7.0,0.0,House,zameen_cc0_2018_2019,2018-19,4318181.818181818,ppm_outlier;,base_2018_19
+Model Town,300000000.0,120.0,6.0,0.0,House,zameen_cc0_2018_2019,2018-19,2500000.0,bad_area;,base_2018_19
+DHA Defence,19000000.0,20.0,2.0,3.0,House,zameen_cc0_2018_2019,2018-19,950000.0,ppm_outlier;,base_2018_19
+Model Town,350000000.0,120.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+DHA Defence,18000000.0,20.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,900000.0,ppm_outlier;,base_2018_19
+DHA Defence,17000000.0,20.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,850000.0,ppm_outlier;,base_2018_19
+DHA Defence,20000000.0,20.0,5.0,5.0,House,zameen_cc0_2018_2019,2018-19,1000000.0,ppm_outlier;,base_2018_19
+Gulberg,370000000.0,120.0,7.0,0.0,House,zameen_cc0_2018_2019,2018-19,3083333.3333333335,bad_area;,base_2018_19
+Bahria Town,18000000.0,5.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,3600000.0,ppm_outlier;,base_2018_19
+Gulberg,45000000.0,10.0,8.0,6.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Bahria Town,19500000.0,5.0,5.0,6.0,House,zameen_cc0_2018_2019,2018-19,3900000.0,ppm_outlier;,base_2018_19
+Bahria Town,11500000.0,10.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,1150000.0,ppm_outlier;,base_2018_19
+Bahria Town,4300000.0,5.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,860000.0,ppm_outlier;,base_2018_19
+Cantt,16000000.0,4.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,4000000.0,ppm_outlier;,base_2018_19
+Wapda Town,16500000.0,20.0,3.0,3.0,House,zameen_cc0_2018_2019,2018-19,825000.0,ppm_outlier;,base_2018_19
+Johar Town,80000000.0,20.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,4000000.0,ppm_outlier;,base_2018_19
+Cantt,9000000.0,11.0,3.0,1.0,House,zameen_cc0_2018_2019,2018-19,818181.8181818182,ppm_outlier;,base_2018_19
+Model Town,3500000.0,0.9,1.0,0.0,Flat,zameen_cc0_2018_2019,2018-19,3888888.888888889,bad_area;,base_2018_19
+Model Town,1500000.0,0.9,1.0,0.0,Flat,zameen_cc0_2018_2019,2018-19,1666666.6666666665,bad_area;,base_2018_19
+Johar Town,2200000.0,3.3,1.0,1.0,Flat,zameen_cc0_2018_2019,2018-19,666666.6666666667,ppm_outlier;,base_2018_19
+Wapda Town,23000000.0,20.0,0.0,0.0,House,zameen_cc0_2018_2019,2018-19,1150000.0,ppm_outlier;,base_2018_19
+DHA Defence,10000000.0,10.0,2.0,2.0,House,zameen_cc0_2018_2019,2018-19,1000000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,7500000.0,10.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,750000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,22500000.0,20.0,5.0,0.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Allama Iqbal Town,12500000.0,10.0,3.0,0.0,House,zameen_cc0_2018_2019,2018-19,1250000.0,ppm_outlier;,base_2018_19
+Bahria Town,65000000.0,20.0,5.0,7.0,House,zameen_cc0_2018_2019,2018-19,3250000.0,ppm_outlier;,base_2018_19
+Model Town,350000000.0,120.0,6.0,6.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Johar Town,4000000.0,5.0,4.0,4.0,House,zameen_cc0_2018_2019,2018-19,800000.0,ppm_outlier;,base_2018_19
+Gulberg,180000000.0,40.0,8.0,0.0,House,zameen_cc0_2018_2019,2018-19,4500000.0,ppm_outlier;,base_2018_19
+Bahria Town,52500000.0,48.0,4.0,5.0,House,zameen_cc0_2018_2019,2018-19,1093750.0,ppm_outlier;,base_2018_19
+DHA Defence,45000000.0,40.0,6.0,7.0,House,zameen_cc0_2018_2019,2018-19,1125000.0,ppm_outlier;,base_2018_19
+Johar Town,19500000.0,5.0,3.0,4.0,House,zameen_cc0_2018_2019,2018-19,3900000.0,ppm_outlier;,base_2018_19
+Model Town,350000000.0,120.0,7.0,8.0,House,zameen_cc0_2018_2019,2018-19,2916666.6666666665,bad_area;,base_2018_19
+Wapda Town,28500000.0,5.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5700000.0,ppm_outlier;,graana_big
+Wapda Town,42500000.0,7.5,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5666666.666666667,ppm_outlier;,graana_big
+Wapda Town,28000000.0,5.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5600000.0,ppm_outlier;,graana_big
+Wapda Town,42500000.0,7.5,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5666666.666666667,ppm_outlier;,graana_big
+Model Town,9500000.0,3.5,2.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2714285.714285714,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+Johar Town,31000000.0,5.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6200000.0,ppm_outlier;,graana_big
+DHA Defence,130000000.0,10.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",13000000.0,ppm_outlier;,graana_big
+Wapda Town,52500000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2625000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+Wapda Town,28500000.0,5.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5700000.0,ppm_outlier;,graana_big
+Bahria Town,4400000.0,2.1333333333333333,,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2062500.0,ppm_outlier;,graana_big
+Bahria Town,4600000.0,2.1333333333333333,,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2156250.0,ppm_outlier;,graana_big
+Bahria Town,88300000.0,14.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6307142.857142857,ppm_outlier;,graana_big
+Bahria Town,89000000.0,14.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6357142.857142857,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+DHA Defence,30000000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+DHA Defence,699000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",69900.0,bad_price;,graana_big
+DHA Defence,699000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",69900.0,bad_price;,graana_big
+DHA Defence,240000000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",12000000.0,ppm_outlier;,graana_big
+Bahria Town,52000.0,2.311111111111111,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",22500.000000000004,bad_price;,graana_big
+Bahria Town,24500000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2450000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+DHA Defence,220000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",11000000.0,ppm_outlier;,graana_big
+Gulberg,47500000.0,15.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3166666.6666666665,ppm_outlier;,graana_big
+Bahria Town,83000000.0,13.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6384615.384615385,ppm_outlier;,graana_big
+DHA Defence,59500000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2975000.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+Johar Town,32500000.0,5.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6500000.0,ppm_outlier;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,180000000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+Johar Town,25800000.0,10.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2580000.0,ppm_outlier;,graana_big
+Bahria Town,129000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6450000.0,ppm_outlier;,graana_big
+Johar Town,61000000.0,10.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6100000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+Bahria Town,4500000.0,2.1333333333333333,,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2109375.0,ppm_outlier;,graana_big
+Bahria Town,57000.0,2.1777777777777776,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",26173.469387755104,bad_price;,graana_big
+Johar Town,45000000.0,5.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+DHA Defence,699000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",69900.0,bad_price;,graana_big
+Johar Town,26900000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2690000.0,ppm_outlier;,graana_big
+Bahria Town,4400000.0,2.0,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2200000.0,ppm_outlier;,graana_big
+Bahria Town,4300000.0,2.0,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2150000.0,ppm_outlier;,graana_big
+Bahria Town,14000000.0,5.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2800000.0,ppm_outlier;,graana_big
+Gulberg,47500000.0,15.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3166666.6666666665,ppm_outlier;,graana_big
+DHA Defence,87500000.0,40.0,6.0,7.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2187500.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+Johar Town,37500000.0,12.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3125000.0,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+Johar Town,30000000.0,5.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6000000.0,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,64000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+DHA Defence,220000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",11000000.0,ppm_outlier;,graana_big
+Johar Town,32500000.0,5.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6500000.0,ppm_outlier;,graana_big
+Johar Town,840000.0,3.5555555555555554,2.0,2.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",236250.0,bad_price;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,55000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2750000.0,ppm_outlier;,graana_big
+DHA Defence,130000000.0,10.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",13000000.0,ppm_outlier;,graana_big
+Wapda Town,59000000.0,10.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5900000.0,ppm_outlier;,graana_big
+Wapda Town,59000000.0,10.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5900000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+DHA Defence,860000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",86000.0,bad_price;,graana_big
+DHA Defence,200000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10000000.0,ppm_outlier;,graana_big
+Wapda Town,28500000.0,5.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5700000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+Bahria Town,53000.0,2.2666666666666666,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",23382.352941176472,bad_price;,graana_big
+Bahria Town,4600000.0,2.1333333333333333,,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2156250.0,ppm_outlier;,graana_big
+DHA Defence,200000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10000.0,bad_price;,graana_big
+Model Town,29500000.0,5.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5900000.0,ppm_outlier;,graana_big
+Wapda Town,55000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2750000.0,ppm_outlier;,graana_big
+DHA Defence,62000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3100000.0,ppm_outlier;,graana_big
+Wapda Town,38000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2533333.3333333335,ppm_outlier;,graana_big
+Wapda Town,44000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2933333.3333333335,ppm_outlier;,graana_big
+Wapda Town,38000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2533333.3333333335,ppm_outlier;,graana_big
+Wapda Town,38000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2533333.3333333335,ppm_outlier;,graana_big
+Wapda Town,29000000.0,5.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5800000.0,ppm_outlier;,graana_big
+Johar Town,45000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+DHA Defence,180000000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9000000.0,ppm_outlier;,graana_big
+DHA Defence,1450000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",72500.0,ppm_outlier;,graana_big
+DHA Defence,220000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",11000000.0,ppm_outlier;,graana_big
+Johar Town,33200000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3320000.0,ppm_outlier;,graana_big
+Wapda Town,28000000.0,5.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5600000.0,ppm_outlier;,graana_big
+Bahria Town,4000000.0,2.1333333333333333,,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1875000.0,ppm_outlier;,graana_big
+Allama Iqbal Town,11000000.0,2.0,2.0,2.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5500000.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+Johar Town,70000.0,5.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",14000.0,bad_price;,graana_big
+DHA Defence,395000000.0,40.0,6.0,8.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9875000.0,ppm_outlier;,graana_big
+DHA Defence,62500000.0,20.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3125000.0,ppm_outlier;,graana_big
+DHA Defence,399500000.0,40.0,6.0,7.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9987500.0,ppm_outlier;,graana_big
+Johar Town,45000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+Johar Town,45500000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3033333.3333333335,ppm_outlier;,graana_big
+Bahria Town,82000000.0,13.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6307692.307692308,ppm_outlier;,graana_big
+Wapda Town,38000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2533333.3333333335,ppm_outlier;,graana_big
+DHA Defence,200000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10000000.0,ppm_outlier;,graana_big
+DHA Defence,150000.0,20.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",7500.0,bad_price;,graana_big
+DHA Defence,200000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10000000.0,ppm_outlier;,graana_big
+DHA Defence,51500000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2575000.0,ppm_outlier;,graana_big
+Johar Town,65000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3250000.0,ppm_outlier;,graana_big
+Johar Town,39000000.0,12.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3250000.0,ppm_outlier;,graana_big
+Wapda Town,46000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2300000.0,ppm_outlier;,graana_big
+Bahria Town,35000.0,1.7333333333333334,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20192.30769230769,bad_price;,graana_big
+DHA Defence,225000000.0,22.0,6.0,7.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10227272.727272727,ppm_outlier;,graana_big
+Bahria Town,12000000.0,2.111111111111111,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5684210.52631579,ppm_outlier;,graana_big
+DHA Defence,12500000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",625000.0,ppm_outlier;,graana_big
+DHA Defence,145000000.0,1.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",145000000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+Johar Town,65000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3250000.0,ppm_outlier;,graana_big
+Johar Town,39500000.0,12.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3291666.6666666665,ppm_outlier;,graana_big
+Johar Town,39000000.0,12.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3250000.0,ppm_outlier;,graana_big
+Bahria Town,12000000.0,1.711111111111111,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",7012987.012987013,ppm_outlier;,graana_big
+Bahria Town,65000.0,1.7777777777777777,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",36562.5,bad_price;,graana_big
+Bahria Town,12000000.0,1.7777777777777777,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6750000.0,ppm_outlier;,graana_big
+Bahria Town,12300000.0,1.6888888888888889,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",7282894.736842105,ppm_outlier;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,62500000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3125000.0,ppm_outlier;,graana_big
+DHA Defence,70000000.0,200.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",350000.0,bad_area;,graana_big
+DHA Defence,185000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,220000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",11000000.0,ppm_outlier;,graana_big
+DHA Defence,59500000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2975000.0,ppm_outlier;,graana_big
+Bahria Town,85000.0,5.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",17000.0,bad_price;,graana_big
+DHA Defence,18900000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1890000.0,ppm_outlier;,graana_big
+DHA Defence,18500000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1850000.0,ppm_outlier;,graana_big
+Gulberg,14000000.0,120.0,5.0,,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",116666.66666666667,bad_area;,graana_big
+Bahria Town,4750000.0,10.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",475000.0,ppm_outlier;,graana_big
+Bahria Town,60000.0,3.5555555555555554,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",16875.0,bad_price;,graana_big
+Bahria Town,900000.0,2.2444444444444445,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",400990.099009901,bad_price;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,225000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",22500.0,bad_price;,graana_big
+DHA Defence,200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",20000.0,bad_price;,graana_big
+DHA Defence,975000000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",48750000.0,ppm_outlier;,graana_big
+DHA Defence,369900000.0,40.0,6.0,7.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9247500.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,200000000.0,20.0,6.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",10000000.0,ppm_outlier;,graana_big
+Wapda Town,15000.0,2.5,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6000.0,bad_price;,graana_big
+DHA Defence,128000000.0,5.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",25600000.0,ppm_outlier;,graana_big
+DHA Defence,210000.0,5.0,3.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",42000.0,bad_price;,graana_big
+DHA Defence,63000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3150000.0,ppm_outlier;,graana_big
+Gulberg,85000000.0,10.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",8500000.0,ppm_outlier;,graana_big
+Bahria Town,50000.0,10.0,2.0,2.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",5000.0,bad_price;,graana_big
+DHA Defence,62000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3100000.0,ppm_outlier;,graana_big
+DHA Defence,18500000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1850000.0,ppm_outlier;,graana_big
+DHA Defence,18200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1820000.0,ppm_outlier;,graana_big
+DHA Defence,18900000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1890000.0,ppm_outlier;,graana_big
+DHA Defence,18900000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1890000.0,ppm_outlier;,graana_big
+DHA Defence,18500000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1850000.0,ppm_outlier;,graana_big
+Allama Iqbal Town,33500000.0,10.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3350000.0,ppm_outlier;,graana_big
+DHA Defence,60000000.0,20.0,4.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3000000.0,ppm_outlier;,graana_big
+DHA Defence,185000000.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9250000.0,ppm_outlier;,graana_big
+DHA Defence,125000000.0,10.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",12500000.0,ppm_outlier;,graana_big
+Bahria Town,13000000.0,1.8222222222222222,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",7134146.341463415,ppm_outlier;,graana_big
+Bahria Town,12000000.0,1.8222222222222222,1.0,1.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",6585365.853658536,ppm_outlier;,graana_big
+Bahria Town,16600000.0,1.7333333333333334,2.0,2.0,Flat,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",9576923.076923076,ppm_outlier;,graana_big
+Johar Town,48000000.0,15.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+Gulberg,315000.0,10.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",31500.0,bad_price;,graana_big
+DHA Defence,64000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+Gulberg,86000000.0,10.0,3.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",8600000.0,ppm_outlier;,graana_big
+Wapda Town,55000000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2750000.0,ppm_outlier;,graana_big
+Wapda Town,53500000.0,20.0,5.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",2675000.0,ppm_outlier;,graana_big
+DHA Defence,18200000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1820000.0,ppm_outlier;,graana_big
+DHA Defence,18000000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1800000.0,ppm_outlier;,graana_big
+DHA Defence,18500000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1850000.0,ppm_outlier;,graana_big
+DHA Defence,18500000.0,10.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",1850000.0,ppm_outlier;,graana_big
+Allama Iqbal Town,19000000.0,5.0,5.0,4.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3800000.0,ppm_outlier;,graana_big
+DHA Defence,135000000.0,1.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",135000000.0,ppm_outlier;,graana_big
+DHA Defence,150000.0,20.0,3.0,3.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",7500.0,bad_price;,graana_big
+DHA Defence,64000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+DHA Defence,10.0,20.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",0.5,bad_price;,graana_big
+DHA Defence,64000000.0,20.0,4.0,5.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",3200000.0,ppm_outlier;,graana_big
+Johar Town,32500000.0,150.0,5.0,6.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",216666.66666666666,bad_area;,graana_big
+DHA Defence,525000000.0,40.0,6.0,7.0,House,graana_big_cc0_uploader,"~2024/25 scrape, date uncertain",13125000.0,ppm_outlier;,graana_big
+Bahria Town,36500000.0,5.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7300000.0,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,7.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+DHA Defence,430000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10750000.0,ppm_outlier;,talha
+DHA Defence,49900000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2495000.0,ppm_outlier;,talha
+Bahria Town,10000000.0,5.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2000000.0,ppm_outlier;,talha
+Bahria Town,27000000.0,5.0,3.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5400000.0,ppm_outlier;,talha
+DHA Defence,410000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10250000.0,ppm_outlier;,talha
+DHA Defence,410000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10250000.0,ppm_outlier;,talha
+DHA Defence,54000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2700000.0,ppm_outlier;,talha
+Bahria Town,28000000.0,20.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1400000.0,ppm_outlier;,talha
+Bahria Town,27000000.0,5.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5400000.0,ppm_outlier;,talha
+DHA Defence,115000.0,20.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5750.0,bad_price;,talha
+DHA Defence,445000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11125000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,419000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10475000.0,ppm_outlier;,talha
+Bahria Town,42500000.0,20.0,2.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2125000.0,ppm_outlier;,talha
+Model Town,560000000.0,120.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4666666.666666667,bad_area;,talha
+DHA Defence,400000000.0,40.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,41500000.0,20.0,4.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2075000.0,ppm_outlier;,talha
+Bahria Town,18000000.0,8.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+DHA Defence,104000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2600000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+Bahria Town,21500000.0,10.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2150000.0,ppm_outlier;,talha
+Cantt,70000000.0,10.0,4.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7000000.0,ppm_outlier;,talha
+Bahria Town,79000000.0,14.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5642857.142857143,ppm_outlier;,talha
+Bahria Town,16500000.0,8.0,3.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2062500.0,ppm_outlier;,talha
+Bahria Town,18000000.0,8.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+Bahria Town,6450000.0,1.3,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4961538.461538461,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+DHA Defence,54000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2700000.0,ppm_outlier;,talha
+DHA Defence,48500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2425000.0,ppm_outlier;,talha
+DHA Defence,104000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2600000.0,ppm_outlier;,talha
+Bahria Town,27000000.0,5.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5400000.0,ppm_outlier;,talha
+Model Town,650000000.0,160.0,10.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4062500.0,bad_area;,talha
+DHA Defence,52500000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+Bahria Town,82000000.0,14.5,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5655172.413793104,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,53500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2675000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+Gulberg,32000000.0,2.8,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11428571.42857143,ppm_outlier;,talha
+DHA Defence,125000000.0,1.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",125000000.0,ppm_outlier;,talha
+DHA Defence,45000000.0,20.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+DHA Defence,54500000.0,20.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2725000.0,ppm_outlier;,talha
+DHA Defence,49000000.0,20.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2450000.0,ppm_outlier;,talha
+DHA Defence,100000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+Johar Town,300000000.0,40.0,7.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7500000.0,ppm_outlier;,talha
+Bahria Town,115000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5750000.0,ppm_outlier;,talha
+Model Town,2500000.0,1.0,1.0,1.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,21000000.0,2.3,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",9130434.782608697,ppm_outlier;,talha
+DHA Defence,410000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10250000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,199900000.0,20.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",9995000.0,ppm_outlier;,talha
+DHA Defence,105000000.0,40.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+DHA Defence,50000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,50000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,53000000.0,20.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2650000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,54500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2725000.0,ppm_outlier;,talha
+DHA Defence,52600000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2630000.0,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+Bahria Town,65000000.0,12.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5416666.666666667,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,105000000.0,40.0,10.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+Model Town,520000000.0,120.0,7.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4333333.333333333,bad_area;,talha
+Bahria Town,42500000.0,20.0,2.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2125000.0,ppm_outlier;,talha
+Bahria Town,27500000.0,5.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5500000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,440000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11000000.0,ppm_outlier;,talha
+Gulberg,3750000.0,2.5,2.0,2.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1500000.0,ppm_outlier;,talha
+Gulberg,600000000.0,40.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",15000000.0,ppm_outlier;,talha
+DHA Defence,105000000.0,40.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+DHA Defence,40000000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2000000.0,ppm_outlier;,talha
+DHA Defence,42000000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2100000.0,ppm_outlier;,talha
+DHA Defence,125000000.0,48.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2604166.6666666665,ppm_outlier;,talha
+Bahria Town,14600000.0,2.4,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6083333.333333334,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+Johar Town,34000000.0,5.0,11.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6800000.0,ppm_outlier;,talha
+Wapda Town,130000000.0,20.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6500000.0,ppm_outlier;,talha
+Wapda Town,60000000.0,40.0,3.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1500000.0,ppm_outlier;,talha
+Model Town,200000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+DHA Defence,105000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+Bahria Town,16000000.0,10.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1600000.0,ppm_outlier;,talha
+Cantt,282500000.0,40.0,5.0,7.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7062500.0,ppm_outlier;,talha
+Model Town,500000000.0,120.0,8.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4166666.6666666665,bad_area;,talha
+DHA Defence,48000000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2400000.0,ppm_outlier;,talha
+Bahria Town,13500000.0,2.4,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5625000.0,ppm_outlier;,talha
+DHA Defence,448000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11200000.0,ppm_outlier;,talha
+Allama Iqbal Town,34000000.0,5.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6800000.0,ppm_outlier;,talha
+DHA Defence,49600000.0,1.0,2.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",49600000.0,ppm_outlier;,talha
+Bahria Town,26000000.0,160.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",162500.0,bad_area;,talha
+Johar Town,42500000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2125000.0,ppm_outlier;,talha
+Gulberg,50000000.0,30.0,10.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1666666.6666666667,ppm_outlier;,talha
+Cantt,3500000.0,2.5,2.0,2.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1400000.0,ppm_outlier;,talha
+DHA Defence,47500000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2375000.0,ppm_outlier;,talha
+Bahria Town,5500000.0,5.0,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1100000.0,ppm_outlier;,talha
+Model Town,500000000.0,120.0,8.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4166666.6666666665,bad_area;,talha
+Cantt,500000000.0,120.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4166666.6666666665,bad_area;,talha
+DHA Defence,90000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+DHA Defence,54000000.0,20.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2700000.0,ppm_outlier;,talha
+DHA Defence,64500000.0,1.0,2.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",64500000.0,ppm_outlier;,talha
+Bahria Town,180000000.0,80.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+Bahria Town,42000000.0,20.0,2.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2100000.0,ppm_outlier;,talha
+DHA Defence,53000000.0,20.0,4.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2650000.0,ppm_outlier;,talha
+DHA Defence,13000000.0,12.0,2.0,2.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1083333.3333333333,ppm_outlier;,talha
+DHA Defence,52500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+DHA Defence,50000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,53800000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2690000.0,ppm_outlier;,talha
+DHA Defence,109000000.0,40.0,10.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2725000.0,ppm_outlier;,talha
+DHA Defence,54000000.0,20.0,4.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2700000.0,ppm_outlier;,talha
+Allama Iqbal Town,24000000.0,10.0,2.0,2.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2400000.0,ppm_outlier;,talha
+DHA Defence,62500000.0,24.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2604166.6666666665,ppm_outlier;,talha
+DHA Defence,11000000.0,8.0,6.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1375000.0,ppm_outlier;,talha
+Bahria Town,250000000.0,40.0,7.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6250000.0,ppm_outlier;,talha
+Bahria Town,45000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+Allama Iqbal Town,72500000.0,10.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7250000.0,ppm_outlier;,talha
+Bahria Town,21500000.0,10.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2150000.0,ppm_outlier;,talha
+Johar Town,34000000.0,5.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",6800000.0,ppm_outlier;,talha
+DHA Defence,52500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+DHA Defence,45000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+DHA Defence,46000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2300000.0,ppm_outlier;,talha
+Allama Iqbal Town,50000000.0,20.0,4.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+Model Town,55000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2750000.0,ppm_outlier;,talha
+DHA Defence,100000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2500000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+Bahria Town,5800000.0,5.0,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1160000.0,ppm_outlier;,talha
+DHA Defence,285000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",14250000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,7.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,410000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10250000.0,ppm_outlier;,talha
+Bahria Town,65000000.0,11.9,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5462184.87394958,ppm_outlier;,talha
+Bahria Town,64000000.0,12.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5333333.333333333,ppm_outlier;,talha
+Bahria Town,9400000.0,5.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1880000.0,ppm_outlier;,talha
+DHA Defence,49500000.0,20.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2475000.0,ppm_outlier;,talha
+Bahria Town,32500000.0,6.2,4.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5241935.483870967,ppm_outlier;,talha
+Gulberg,550000000.0,140.0,10.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",3928571.4285714286,bad_area;,talha
+Johar Town,42500000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2125000.0,ppm_outlier;,talha
+DHA Defence,75000000.0,5.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",15000000.0,ppm_outlier;,talha
+Bahria Town,83000000.0,14.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5928571.428571428,ppm_outlier;,talha
+Johar Town,140000000.0,20.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7000000.0,ppm_outlier;,talha
+Bahria Town,21000000.0,10.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2100000.0,ppm_outlier;,talha
+Allama Iqbal Town,52500000.0,30.0,7.0,7.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1750000.0,ppm_outlier;,talha
+Bahria Town,29500000.0,5.0,3.0,3.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5900000.0,ppm_outlier;,talha
+Model Town,550000000.0,120.0,11.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",4583333.333333333,bad_area;,talha
+DHA Defence,54900000.0,22.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2495454.5454545454,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,6.0,7.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+Bahria Town,22500000.0,10.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2250000.0,ppm_outlier;,talha
+Allama Iqbal Town,70000000.0,10.0,5.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",7000000.0,ppm_outlier;,talha
+DHA Defence,200000000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+DHA Defence,52500000.0,20.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+Bahria Town,26500000.0,5.0,3.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",5300000.0,ppm_outlier;,talha
+DHA Defence,400000000.0,40.0,6.0,8.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10000000.0,ppm_outlier;,talha
+Bahria Town,2413000.0,1.8,1.0,1.0,Flat,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",1340555.5555555555,ppm_outlier;,talha
+DHA Defence,420000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10500000.0,ppm_outlier;,talha
+Johar Town,32500000.0,15.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2166666.6666666665,ppm_outlier;,talha
+DHA Defence,105000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2625000.0,ppm_outlier;,talha
+DHA Defence,93500000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2337500.0,ppm_outlier;,talha
+DHA Defence,430000000.0,40.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10750000.0,ppm_outlier;,talha
+DHA Defence,415000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",10375000.0,ppm_outlier;,talha
+DHA Defence,130000000.0,54.0,5.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2407407.407407407,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,450000000.0,40.0,6.0,6.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",11250000.0,ppm_outlier;,talha
+DHA Defence,49000000.0,20.0,3.0,4.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",2450000.0,ppm_outlier;,talha
+Johar Town,165000000.0,20.0,4.0,5.0,House,talha_lahore_housing_cc0_uploader,"~2023, date uncertain",8250000.0,ppm_outlier;,talha
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,300000.0,1800.0,3.0,3.0,House,graana_2022_lahore_rent,2022-11,166.66666666666666,bad_area;,rent_2022
+Gulberg,400000.0,1.0,5.0,6.0,House,graana_2022_lahore_rent,2022-11,400000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+DHA Defence,180000.0,30.0,3.0,3.0,House,graana_2022_lahore_rent,2022-11,6000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+DHA Defence,50000.0,10.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,5000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Johar Town,18000.0,300.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,60.0,bad_area;,rent_2022
+Bahria Town,45000.0,300.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,150.0,bad_area;,rent_2022
+Bahria Town,30000.0,300.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Bahria Town,70000.0,500.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,140.0,bad_area;,rent_2022
+Bahria Town,55000.0,350.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,157.14285714285714,bad_area;,rent_2022
+Bahria Town,70000.0,350.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,200.0,bad_area;,rent_2022
+Bahria Town,140000.0,650.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,215.3846153846154,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Johar Town,25000.0,300.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,83.33333333333333,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,70000.0,10.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,7000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Johar Town,30000.0,300.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Johar Town,18000.0,6.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,3000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+DHA Defence,30000.0,450.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,66.66666666666667,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+DHA Defence,40000.0,8.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,5000.0,ppm_outlier;,rent_2022
+DHA Defence,40000.0,8.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,5000.0,ppm_outlier;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,45000.0,10.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,4500.0,ppm_outlier;,rent_2022
+Bahria Town,45000.0,400.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,112.5,bad_area;,rent_2022
+Bahria Town,42000.0,450.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,93.33333333333333,bad_area;,rent_2022
+Bahria Town,32000.0,400.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,80.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Bahria Town,80000.0,650.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,123.07692307692308,bad_area;,rent_2022
+Bahria Town,42000.0,350.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,120.0,bad_area;,rent_2022
+Bahria Town,40000.0,350.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,114.28571428571429,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Cantt,22000.0,450.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,48.888888888888886,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+DHA Defence,30000.0,450.0,1.0,1.0,House,graana_2022_lahore_rent,2022-11,66.66666666666667,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,260000.0,2500.0,2.0,2.0,House,graana_2022_lahore_rent,2022-11,104.0,bad_area;,rent_2022
+DHA Defence,165000.0,2200.0,3.0,4.0,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Wapda Town,190000.0,2700.0,,,House,graana_2022_lahore_rent,2022-11,70.37037037037037,bad_area;,rent_2022
+Johar Town,150000.0,900.0,,,House,graana_2022_lahore_rent,2022-11,166.66666666666666,bad_area;,rent_2022
+Gulberg,700000.0,1.0,,,House,graana_2022_lahore_rent,2022-11,700000.0,ppm_outlier;,rent_2022
+Gulberg,450000.0,6000.0,,,House,graana_2022_lahore_rent,2022-11,75.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+Gulberg,550000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,220.0,bad_area;,rent_2022
+Gulberg,650000.0,2500.0,,,House,graana_2022_lahore_rent,2022-11,260.0,bad_area;,rent_2022
+Gulberg,600000.0,6000.0,,2.0,House,graana_2022_lahore_rent,2022-11,100.0,bad_area;,rent_2022
+DHA Defence,18000.0,20.0,1.0,1.0,House,zameen_cc0_rent,2018-19,900.0,ppm_outlier;,rent_base
+Allama Iqbal Town,20000.0,1.0,1.0,1.0,House,zameen_cc0_rent,2018-19,20000.0,ppm_outlier;,rent_base
+Wapda Town,1400000.0,80.0,0.0,0.0,House,zameen_cc0_rent,2018-19,17500.0,ppm_outlier;,rent_base
+Johar Town,13500.0,20.0,1.0,1.0,House,zameen_cc0_rent,2018-19,675.0,ppm_outlier;,rent_base
+Gulberg,22000.0,0.9,1.0,1.0,House,zameen_cc0_rent,2018-19,24444.444444444445,bad_area;,rent_base
+Allama Iqbal Town,10000.0,0.9,1.0,1.0,House,zameen_cc0_rent,2018-19,11111.111111111111,bad_area;,rent_base
+Gulberg,12000.0,10.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1200.0,ppm_outlier;,rent_base
+DHA Defence,400000.0,20.0,5.0,6.0,House,zameen_cc0_rent,2018-19,20000.0,ppm_outlier;,rent_base
+Gulberg,130000.0,5.3,2.0,2.0,House,zameen_cc0_rent,2018-19,24528.301886792455,ppm_outlier;,rent_base
+Gulberg,60000.0,40.0,3.0,0.0,House,zameen_cc0_rent,2018-19,1500.0,ppm_outlier;,rent_base
+Wapda Town,13000.0,10.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1300.0,ppm_outlier;,rent_base
+Gulberg,250000.0,10.0,3.0,3.0,House,zameen_cc0_rent,2018-19,25000.0,ppm_outlier;,rent_base
+Bahria Town,35000.0,1.6,1.0,1.0,House,zameen_cc0_rent,2018-19,21875.0,ppm_outlier;,rent_base
+Johar Town,13000.0,0.9,1.0,1.0,House,zameen_cc0_rent,2018-19,14444.444444444443,bad_area;,rent_base
+DHA Defence,8000.0,10.0,4.0,5.0,House,zameen_cc0_rent,2018-19,800.0,ppm_outlier;,rent_base
+Gulberg,18000.0,20.0,1.0,1.0,House,zameen_cc0_rent,2018-19,900.0,ppm_outlier;,rent_base
+Allama Iqbal Town,10000.0,10.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1000.0,ppm_outlier;,rent_base
+Johar Town,350000.0,20.0,0.0,0.0,House,zameen_cc0_rent,2018-19,17500.0,ppm_outlier;,rent_base
+Bahria Town,15000.0,10.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1500.0,ppm_outlier;,rent_base
+Gulberg,4000000.0,200.0,0.0,0.0,House,zameen_cc0_rent,2018-19,20000.0,bad_area;,rent_base
+Wapda Town,35000.0,1.5,0.0,1.0,House,zameen_cc0_rent,2018-19,23333.333333333332,ppm_outlier;,rent_base
+Model Town,15500.0,20.0,1.0,1.0,House,zameen_cc0_rent,2018-19,775.0,ppm_outlier;,rent_base
+Gulberg,12000.0,15.0,1.0,1.0,House,zameen_cc0_rent,2018-19,800.0,ppm_outlier;,rent_base
+Gulberg,1500000.0,120.0,6.0,6.0,House,zameen_cc0_rent,2018-19,12500.0,bad_area;,rent_base
+Johar Town,8000.0,0.5,0.0,0.0,House,zameen_cc0_rent,2018-19,16000.0,bad_area;,rent_base
+Bahria Town,30000.0,1.3,1.0,1.0,House,zameen_cc0_rent,2018-19,23076.923076923074,ppm_outlier;,rent_base
+Johar Town,8000.0,0.6,0.0,0.0,House,zameen_cc0_rent,2018-19,13333.333333333334,bad_area;,rent_base
+Gulberg,1300000.0,120.0,6.0,7.0,House,zameen_cc0_rent,2018-19,10833.333333333334,bad_area;,rent_base
+Johar Town,350000.0,20.0,9.0,5.0,House,zameen_cc0_rent,2018-19,17500.0,ppm_outlier;,rent_base
+Gulberg,230000.0,8.9,3.0,0.0,House,zameen_cc0_rent,2018-19,25842.696629213482,ppm_outlier;,rent_base
+Cantt,230000.0,10.2,3.0,4.0,House,zameen_cc0_rent,2018-19,22549.01960784314,ppm_outlier;,rent_base
+Johar Town,8000.0,0.5,10.0,10.0,House,zameen_cc0_rent,2018-19,16000.0,bad_area;,rent_base
+Johar Town,6000.0,12.0,1.0,1.0,House,zameen_cc0_rent,2018-19,500.0,ppm_outlier;,rent_base
+Model Town,18000.0,0.8,1.0,1.0,House,zameen_cc0_rent,2018-19,22500.0,bad_area;,rent_base
+Wapda Town,70000.0,40.0,3.0,3.0,House,zameen_cc0_rent,2018-19,1750.0,ppm_outlier;,rent_base
+DHA Defence,30000.0,40.0,2.0,2.0,House,zameen_cc0_rent,2018-19,750.0,ppm_outlier;,rent_base
+Cantt,74900.0,160.0,3.0,5.0,House,zameen_cc0_rent,2018-19,468.125,bad_area;,rent_base
+DHA Defence,150000.0,8.0,3.0,3.0,House,zameen_cc0_rent,2018-19,18750.0,ppm_outlier;,rent_base
+Cantt,20000.0,100.0,1.0,2.0,House,zameen_cc0_rent,2018-19,200.0,ppm_outlier;,rent_base
+Cantt,50000.0,200.0,3.0,2.0,House,zameen_cc0_rent,2018-19,250.0,bad_area;,rent_base
+Model Town,16000.0,1.0,1.0,1.0,House,zameen_cc0_rent,2018-19,16000.0,ppm_outlier;,rent_base
+Gulberg,3000000.0,160.0,0.0,0.0,House,zameen_cc0_rent,2018-19,18750.0,bad_area;,rent_base
+Bahria Town,38000.0,20.0,2.0,2.0,House,zameen_cc0_rent,2018-19,1900.0,ppm_outlier;,rent_base
+Cantt,12000.0,10.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1200.0,ppm_outlier;,rent_base
+DHA Defence,28000.0,40.0,1.0,1.0,House,zameen_cc0_rent,2018-19,700.0,ppm_outlier;,rent_base
+Gulberg,150000.0,5.8,2.0,3.0,House,zameen_cc0_rent,2018-19,25862.068965517243,ppm_outlier;,rent_base
+Bahria Town,40000.0,1.7,1.0,0.0,House,zameen_cc0_rent,2018-19,23529.411764705885,ppm_outlier;,rent_base
+Allama Iqbal Town,8000.0,0.5,0.0,0.0,House,zameen_cc0_rent,2018-19,16000.0,bad_area;,rent_base
+Johar Town,36000.0,20.0,2.0,0.0,House,zameen_cc0_rent,2018-19,1800.0,ppm_outlier;,rent_base
+Johar Town,27000.0,1.4,1.0,1.0,House,zameen_cc0_rent,2018-19,19285.714285714286,ppm_outlier;,rent_base
+Johar Town,38000.0,2.1,1.0,1.0,House,zameen_cc0_rent,2018-19,18095.238095238095,ppm_outlier;,rent_base
+Allama Iqbal Town,18000.0,0.9,0.0,0.0,House,zameen_cc0_rent,2018-19,20000.0,bad_area;,rent_base
+Cantt,22000.0,1.0,3.0,0.0,House,zameen_cc0_rent,2018-19,22000.0,ppm_outlier;,rent_base
+Model Town,150000.0,10.0,4.0,0.0,House,zameen_cc0_rent,2018-19,15000.0,ppm_outlier;,rent_base
+Allama Iqbal Town,14000.0,0.7,1.0,0.0,House,zameen_cc0_rent,2018-19,20000.0,bad_area;,rent_base
+Allama Iqbal Town,18000.0,0.9,1.0,0.0,House,zameen_cc0_rent,2018-19,20000.0,bad_area;,rent_base
+Cantt,25000.0,180.0,1.0,1.0,House,zameen_cc0_rent,2018-19,138.88888888888889,bad_area;,rent_base
+Bahria Town,22000.0,12.0,1.0,1.0,House,zameen_cc0_rent,2018-19,1833.3333333333333,ppm_outlier;,rent_base
+Model Town,22000.0,40.0,1.0,1.0,House,zameen_cc0_rent,2018-19,550.0,ppm_outlier;,rent_base
+DHA Defence,25000.0,1.0,1.0,1.0,House,zameen_cc0_rent,2018-19,25000.0,ppm_outlier;,rent_base
+DHA Defence,22000.0,1.1,1.0,1.0,House,zameen_cc0_rent,2018-19,20000.0,ppm_outlier;,rent_base

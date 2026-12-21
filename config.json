@@ -1,0 +1,4 @@
+{"model_name":"PropConfidence","version":"0.1.0","city":"Lahore","marla_sqft":225,
+ "outlier_p_low":0.005,"outlier_p_high":0.995,"bands":[0.8,0.9],
+ "basis":"2018-19 asking prices, CC0; not sold, not current",
+ "index_factor_2019_to_2026":{"low":1.6,"central":2.0,"high":2.5,"confidence":"low, calibrate with verified listings"}}

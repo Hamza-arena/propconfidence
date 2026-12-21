@@ -1,0 +1,26 @@
+# Secrets and local config
+.env
+*.env
+*.key
+*.pem
+credentials*
+*secret*
+
+# Raw / licence-unclear / approval-needed data — never redistribute
+data/raw/
+*.zip
+*.pdf
+*.xlsx
+*.db
+*.sqlite3
+
+# Model artifacts (retrain locally; pickle files are not shipped)
+artifacts/*.pkl
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

@@ -1,0 +1,426 @@
+{
+ "counts": {
+  "base_2018_19": {
+   "rows_in_8soc": 6449,
+   "clean": 6298,
+   "quarantined": 151,
+   "duplicates_removed": 0,
+   "per_society_clean": {
+    "DHA Defence": 1944,
+    "Bahria Town": 1149,
+    "Johar Town": 960,
+    "Gulberg": 406,
+    "Model Town": 400,
+    "Cantt": 411,
+    "Wapda Town": 404,
+    "Allama Iqbal Town": 624
+   }
+  },
+  "graana_big": {
+   "rows_in_8soc": 7534,
+   "clean": 1870,
+   "quarantined": 176,
+   "duplicates_removed": 5488,
+   "per_society_clean": {
+    "DHA Defence": 656,
+    "Bahria Town": 553,
+    "Johar Town": 306,
+    "Gulberg": 114,
+    "Model Town": 24,
+    "Cantt": 1,
+    "Wapda Town": 214,
+    "Allama Iqbal Town": 2
+   }
+  },
+  "talha": {
+   "rows_in_8soc": 7948,
+   "clean": 3120,
+   "quarantined": 172,
+   "duplicates_removed": 4656,
+   "per_society_clean": {
+    "DHA Defence": 1493,
+    "Bahria Town": 644,
+    "Johar Town": 340,
+    "Gulberg": 137,
+    "Model Town": 93,
+    "Cantt": 101,
+    "Wapda Town": 165,
+    "Allama Iqbal Town": 147
+   }
+  },
+  "rent_2022": {
+   "rows_in_8soc": 7779,
+   "clean": 263,
+   "quarantined": 611,
+   "duplicates_removed": 6905,
+   "per_society_clean": {
+    "DHA Defence": 130,
+    "Bahria Town": 4,
+    "Johar Town": 58,
+    "Gulberg": 37,
+    "Model Town": 10,
+    "Cantt": 1,
+    "Wapda Town": 21,
+    "Allama Iqbal Town": 2
+   }
+  },
+  "rent_base": {
+   "rows_in_8soc": 1924,
+   "clean": 1814,
+   "quarantined": 61,
+   "duplicates_removed": 49,
+   "per_society_clean": {
+    "DHA Defence": 296,
+    "Bahria Town": 216,
+    "Johar Town": 309,
+    "Gulberg": 384,
+    "Model Town": 182,
+    "Cantt": 195,
+    "Wapda Town": 107,
+    "Allama Iqbal Town": 125
+   }
+  }
+ },
+ "cross_source_overlap_keys": {
+  "base_vs_graana_big": 0,
+  "base_vs_talha": 299
+ },
+ "validation": {
+  "split": {
+   "train": 3662,
+   "calibration": 1146,
+   "test": 1490,
+   "grouped_by": "locality|type|area|bed|bath (near-duplicates never split)"
+  },
+  "overall": {
+   "n": 1490,
+   "mdape_pct": 16.0,
+   "ppe10_pct": 32.3,
+   "ppe20_pct": 60.4,
+   "bias_pct": 2.6,
+   "coverage80_pct": 82.4,
+   "coverage90_pct": 92.7,
+   "median_band90_width_pct": 82.3
+  },
+  "by_density": {
+   "medium": {
+    "n": 291,
+    "mdape_pct": 14.61,
+    "ppe10_pct": 34.0,
+    "ppe20_pct": 66.0,
+    "bias_pct": 2.67,
+    "coverage80_pct": 84.2,
+    "coverage90_pct": 93.8,
+    "median_band90_width_pct": 74.2
+   },
+   "dense": {
+    "n": 1199,
+    "mdape_pct": 16.37,
+    "ppe10_pct": 31.9,
+    "ppe20_pct": 59.0,
+    "bias_pct": 2.59,
+    "coverage80_pct": 82.0,
+    "coverage90_pct": 92.4,
+    "median_band90_width_pct": 87.9
+   }
+  },
+  "by_type": {
+   "Flat": {
+    "n": 93,
+    "mdape_pct": 20.14,
+    "ppe10_pct": 28.0,
+    "ppe20_pct": 49.5,
+    "bias_pct": 5.88,
+    "coverage80_pct": 87.1,
+    "coverage90_pct": 94.6,
+    "median_band90_width_pct": 100.3
+   },
+   "House": {
+    "n": 1397,
+    "mdape_pct": 15.92,
+    "ppe10_pct": 32.6,
+    "ppe20_pct": 61.1,
+    "bias_pct": 2.39,
+    "coverage80_pct": 82.1,
+    "coverage90_pct": 92.6,
+    "median_band90_width_pct": 81.2
+   }
+  },
+  "top_localities": {
+   "Allama Iqbal Town": {
+    "n": 81,
+    "mdape_pct": 15.49,
+    "ppe10_pct": 33.3,
+    "ppe20_pct": 56.8,
+    "bias_pct": 0.19,
+    "coverage80_pct": 81.5,
+    "coverage90_pct": 97.5,
+    "median_band90_width_pct": 88.8
+   },
+   "Bahria Town": {
+    "n": 247,
+    "mdape_pct": 12.65,
+    "ppe10_pct": 38.9,
+    "ppe20_pct": 69.6,
+    "bias_pct": 5.47,
+    "coverage80_pct": 83.4,
+    "coverage90_pct": 93.1,
+    "median_band90_width_pct": 58.9
+   },
+   "Cantt": {
+    "n": 93,
+    "mdape_pct": 14.25,
+    "ppe10_pct": 31.2,
+    "ppe20_pct": 67.7,
+    "bias_pct": 1.64,
+    "coverage80_pct": 80.6,
+    "coverage90_pct": 91.4,
+    "median_band90_width_pct": 68.1
+   },
+   "DHA Defence": {
+    "n": 670,
+    "mdape_pct": 19.02,
+    "ppe10_pct": 27.9,
+    "ppe20_pct": 53.1,
+    "bias_pct": 1.85,
+    "coverage80_pct": 80.3,
+    "coverage90_pct": 90.9,
+    "median_band90_width_pct": 97.7
+   },
+   "Gulberg": {
+    "n": 61,
+    "mdape_pct": 21.02,
+    "ppe10_pct": 27.9,
+    "ppe20_pct": 44.3,
+    "bias_pct": 2.59,
+    "coverage80_pct": 83.6,
+    "coverage90_pct": 91.8,
+    "median_band90_width_pct": 98.1
+   },
+   "Johar Town": {
+    "n": 201,
+    "mdape_pct": 14.01,
+    "ppe10_pct": 36.3,
+    "ppe20_pct": 66.7,
+    "bias_pct": 2.49,
+    "coverage80_pct": 86.1,
+    "coverage90_pct": 94.5,
+    "median_band90_width_pct": 78.4
+   },
+   "Model Town": {
+    "n": 58,
+    "mdape_pct": 16.06,
+    "ppe10_pct": 31.0,
+    "ppe20_pct": 60.3,
+    "bias_pct": 3.41,
+    "coverage80_pct": 79.3,
+    "coverage90_pct": 94.8,
+    "median_band90_width_pct": 89.6
+   },
+   "Wapda Town": {
+    "n": 79,
+    "mdape_pct": 11.43,
+    "ppe10_pct": 44.3,
+    "ppe20_pct": 84.8,
+    "bias_pct": 3.39,
+    "coverage80_pct": 92.4,
+    "coverage90_pct": 97.5,
+    "median_band90_width_pct": 67.6
+   }
+  },
+  "conformal_q80": 0.07763956208867451,
+  "conformal_q90": 0.11615188273509226,
+  "basis": "8 societies, 2018-19 asking (CC0), not sold",
+  "societies": [
+   "DHA Defence",
+   "Bahria Town",
+   "Johar Town",
+   "Gulberg",
+   "Model Town",
+   "Cantt",
+   "Wapda Town",
+   "Allama Iqbal Town"
+  ]
+ },
+ "calibration_2026": {
+  "DHA Defence": {
+   "factor_2026_central": 2.006,
+   "factor_2026_low": 1.765,
+   "factor_2026_high": 2.246,
+   "uncertainty_pct": 12.0,
+   "ratio_talha_2023_vs_base": 1.779,
+   "talha_weight": 1428,
+   "ratio_graana_2024_25_vs_base": 1.939,
+   "graana_weight": 624,
+   "base_median_house_ppm_2018_19": 2660645,
+   "implied_2026_median_house_ppm": 5336195,
+   "fbr_2024_residential_plot_pkr_per_marla": 1550000,
+   "fbr_floor_vs_implied_2026_ppm": 0.29,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Bahria Town": {
+   "factor_2026_central": 2.083,
+   "factor_2026_low": 1.756,
+   "factor_2026_high": 2.41,
+   "uncertainty_pct": 15.7,
+   "ratio_talha_2023_vs_base": 1.746,
+   "talha_weight": 480,
+   "ratio_graana_2024_25_vs_base": 2.21,
+   "graana_weight": 277,
+   "base_median_house_ppm_2018_19": 2045455,
+   "implied_2026_median_house_ppm": 4260664,
+   "fbr_2024_residential_plot_pkr_per_marla": 1350600,
+   "fbr_floor_vs_implied_2026_ppm": 0.317,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Johar Town": {
+   "factor_2026_central": 2.057,
+   "factor_2026_low": 1.81,
+   "factor_2026_high": 2.303,
+   "uncertainty_pct": 12.0,
+   "ratio_talha_2023_vs_base": 1.851,
+   "talha_weight": 298,
+   "ratio_graana_2024_25_vs_base": 1.965,
+   "graana_weight": 296,
+   "base_median_house_ppm_2018_19": 2300000,
+   "implied_2026_median_house_ppm": 4730235,
+   "fbr_2024_residential_plot_pkr_per_marla": 1570600,
+   "fbr_floor_vs_implied_2026_ppm": 0.332,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Gulberg": {
+   "factor_2026_central": 1.705,
+   "factor_2026_low": 1.271,
+   "factor_2026_high": 2.139,
+   "uncertainty_pct": 25.5,
+   "ratio_talha_2023_vs_base": 1.817,
+   "talha_weight": 56,
+   "ratio_graana_2024_25_vs_base": 1.477,
+   "graana_weight": 105,
+   "base_median_house_ppm_2018_19": 2812500,
+   "implied_2026_median_house_ppm": 4795761,
+   "fbr_2024_residential_plot_pkr_per_marla": 2464400,
+   "fbr_floor_vs_implied_2026_ppm": 0.514,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Model Town": {
+   "factor_2026_central": 2.036,
+   "factor_2026_low": 1.707,
+   "factor_2026_high": 2.365,
+   "uncertainty_pct": 16.2,
+   "ratio_talha_2023_vs_base": 1.731,
+   "talha_weight": 67,
+   "ratio_graana_2024_25_vs_base": 2.208,
+   "graana_weight": 23,
+   "base_median_house_ppm_2018_19": 2500000,
+   "implied_2026_median_house_ppm": 5090456,
+   "fbr_2024_residential_plot_pkr_per_marla": 1619400,
+   "fbr_floor_vs_implied_2026_ppm": 0.318,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Cantt": {
+   "factor_2026_central": 1.954,
+   "factor_2026_low": 1.553,
+   "factor_2026_high": 2.354,
+   "uncertainty_pct": 20.5,
+   "ratio_talha_2023_vs_base": 1.73,
+   "talha_weight": 82,
+   "ratio_graana_2024_25_vs_base": null,
+   "graana_weight": 0,
+   "base_median_house_ppm_2018_19": 2166667,
+   "implied_2026_median_house_ppm": 4232775,
+   "fbr_2024_residential_plot_pkr_per_marla": 2410500,
+   "fbr_floor_vs_implied_2026_ppm": 0.569,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Wapda Town": {
+   "factor_2026_central": 1.979,
+   "factor_2026_low": 1.741,
+   "factor_2026_high": 2.216,
+   "uncertainty_pct": 12.0,
+   "ratio_talha_2023_vs_base": 1.739,
+   "talha_weight": 156,
+   "ratio_graana_2024_25_vs_base": 1.933,
+   "graana_weight": 208,
+   "base_median_house_ppm_2018_19": 2091667,
+   "implied_2026_median_house_ppm": 4139327,
+   "fbr_2024_residential_plot_pkr_per_marla": 1155600,
+   "fbr_floor_vs_implied_2026_ppm": 0.279,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  },
+  "Allama Iqbal Town": {
+   "factor_2026_central": 2.044,
+   "factor_2026_low": 1.625,
+   "factor_2026_high": 2.463,
+   "uncertainty_pct": 20.5,
+   "ratio_talha_2023_vs_base": 1.81,
+   "talha_weight": 133,
+   "ratio_graana_2024_25_vs_base": null,
+   "graana_weight": 0,
+   "base_median_house_ppm_2018_19": 2300000,
+   "implied_2026_median_house_ppm": 4700819,
+   "fbr_2024_residential_plot_pkr_per_marla": null,
+   "fbr_floor_vs_implied_2026_ppm": null,
+   "basis": "snapshot matched ratio x damped CPI growth; asking basis; NOT exact, NOT sold price"
+  }
+ },
+ "backtest": {
+  "talha_2023": {
+   "cpi_only_factor_from_2019": 1.884,
+   "error_pct_by_society": {
+    "DHA Defence": 5.9,
+    "Bahria Town": 7.9,
+    "Johar Town": 1.8,
+    "Gulberg": 3.7,
+    "Model Town": 8.8,
+    "Cantt": 8.9,
+    "Wapda Town": 8.3,
+    "Allama Iqbal Town": 4.1
+   },
+   "median_abs_error_pct": 6.9,
+   "note": "positive = CPI-only over-predicts house asking growth"
+  },
+  "graana_2024_25": {
+   "cpi_only_factor_from_2019": 2.197,
+   "error_pct_by_society": {
+    "DHA Defence": 13.3,
+    "Bahria Town": -0.6,
+    "Johar Town": 11.8,
+    "Gulberg": 48.8,
+    "Model Town": -0.5,
+    "Wapda Town": 13.6
+   },
+   "median_abs_error_pct": 12.6,
+   "note": "positive = CPI-only over-predicts house asking growth"
+  },
+  "rent_2022": {
+   "cpi_only_factor_from_2019": 1.44,
+   "actual_rent_ratio_by_society": {
+    "DHA Defence": 2.072,
+    "Bahria Town": null,
+    "Johar Town": 1.429,
+    "Gulberg": 1.455,
+    "Model Town": null,
+    "Cantt": null,
+    "Wapda Town": null,
+    "Allama Iqbal Town": null
+   },
+   "note": "Lahore Graana 2022 is rent-only; no 2022 sale backtest possible from it"
+  }
+ },
+ "cpi_used": {
+  "2019": 182.32,
+  "2022": 262.62,
+  "2023": 343.42,
+  "2024": 386.8,
+  "2025": 400.52,
+  "2026": 420.546
+ },
+ "limitations": [
+  "asking not sold",
+  "snapshot dates uncertain (Talha ~2023, Graana big ~2024/25)",
+  "Cantt absent in Graana big; Allama Iqbal Town tiny in Graana big",
+  "FBR is tax floor for open plot, not house market price",
+  "2026 factor is scenario estimate with uncertainty, calibrate with verified current listings"
+ ]
+}
